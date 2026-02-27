@@ -1,8 +1,6 @@
 # Payment Gateway Service
 
-This repository contains a lightweight payment gateway implemented as part of chechout.com assessment. The service accepts payment requests, validates them, forwards them to a fake acquiring
-bank and returns the result. Payments are stored in memory and retrievable
-by ID.
+This repository contains a lightweight payment gateway implemented as part of checkout.com coding assessment. The service accepts payment requests, validates them, forwards them to a fake acquiring bank and returns the result. Payments are stored in memory and retrievable by ID.
 
 ## Overview of the application
 
@@ -77,5 +75,6 @@ The tests consist of:
   not production‑grade. PCI compliance would be required for real systems.
 * **RestTemplate usage** – this is the classic blocking client. A newer
   reactive stack would prefer other options;
+
 
 
